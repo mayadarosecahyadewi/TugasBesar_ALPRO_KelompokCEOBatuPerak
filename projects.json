@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "project_name": "Cari Barang",
+    "client_name": "Bambang",
+    "deadline": "2026-05-30",
+    "payment": 250000,
+    "status": "sedang dikerjakan"
+  },
+  {
+    "id": 2,
+    "project_name": "Website Portfolio",
+    "client_name": "Nadia",
+    "deadline": "2026-06-04",
+    "payment": 1200000,
+    "status": "pending"
+  },
+  {
+    "id": 3,
+    "project_name": "Logo Coffee Shop",
+    "client_name": "Raka",
+    "deadline": "2026-05-28",
+    "payment": 650000,
+    "status": "selesai"
+  },
+  {
+    "id": 4,
+    "project_name": "Dashboard Penjualan",
+    "client_name": "Bambang",
+    "deadline": "2026-06-12",
+    "payment": 3500000,
+    "status": "sedang dikerjakan"
+  },
+  {
+    "id": 5,
+    "project_name": "Aplikasi Kasir",
+    "client_name": "Sinta",
+    "deadline": "2026-06-01",
+    "payment": 2800000,
+    "status": "pending"
+  },
+  {
+    "id": 6,
+    "project_name": "Desain Poster Event",
+    "client_name": "Yoga",
+    "deadline": "2026-05-26",
+    "payment": 450000,
+    "status": "selesai"
+  },
+  {
+    "id": 7,
+    "project_name": "Landing Page Produk",
+    "client_name": "Nadia",
+    "deadline": "2026-06-08",
+    "payment": 1750000,
+    "status": "sedang dikerjakan"
+  },
+  {
+    "id": 8,
+    "project_name": "Sistem Booking Studio",
+    "client_name": "Dimas",
+    "deadline": "2026-06-18",
+    "payment": 4200000,
+    "status": "pending"
+  },
+  {
+    "id": 9,
+    "project_name": "Company Profile",
+    "client_name": "Maya",
+    "deadline": "2026-05-31",
+    "payment": 2100000,
+    "status": "selesai"
+  },
+  {
+    "id": 10,
+    "project_name": "Mobile UI Laundry",
+    "client_name": "Raka",
+    "deadline": "2026-06-15",
+    "payment": 1600000,
+    "status": "sedang dikerjakan"
+  },
+  {
+    "id": 11,
+    "project_name": "Admin Panel Inventori",
+    "client_name": "Citra",
+    "deadline": "2026-06-22",
+    "payment": 5000000,
+    "status": "pending"
+  },
+  {
+    "id": 12,
+    "project_name": "Maintenance Website",
+    "client_name": "Sinta",
+    "deadline": "2026-06-06",
+    "payment": 900000,
+    "status": "selesai"
+  }
+]
